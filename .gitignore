@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Never publish: Space-Track TLE files, raw controller logs (drive data), mount models
+SatTLEs*.txt
+*TLE*.txt
+!README_TLE.txt
+ControllerLog*.csv
+*.PXP
+*.pxp
+
+results/
+figures/out/
+
+# FITS images: archived in Zenodo only
+data/d1/fits/
+data/images/fits/
